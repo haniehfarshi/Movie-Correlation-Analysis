@@ -12,9 +12,17 @@ I compared budget, audience vote count, average score, runtime and release year 
 
 ## Results
 
-![Production budget and box office gross for 5,421 films](budget-gross.png)
+### How closely does budget track gross earnings?
+
+![Scatter plot of production budget versus box office gross for 5,421 films, with a rising fitted line.](images/budget-gross-regression.webp)
 
 The fitted line slopes upward, but films with similar production budgets earned widely different amounts.
+
+### Which features are most closely related to gross earnings?
+
+![Pearson correlation heatmap for year, score, votes, budget, gross and runtime.](images/movie-correlations.webp)
+
+In the gross earnings row, budget (0.74) and vote count (0.61) stand out. Average audience score has a weaker linear association with earnings (0.22).
 
 Each column compares the same five features with gross earnings. Bold values mark the strongest association within each method.
 
