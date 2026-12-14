@@ -1,6 +1,6 @@
 # Movie budgets, audience votes and box office revenue
 
-**Which movie characteristic is most closely associated with gross earnings?** Across 5,421 films with complete records, production budget had the strongest linear relationship with gross earnings. Audience vote count tracked the ranking of films by earnings more closely.
+I used Python and pandas to compare five movie features with box office revenue across 5,421 films. Production budget had the strongest linear correlation with revenue (Pearson’s r = 0.74), while audience vote count had the strongest rank correlation (Spearman’s ρ = 0.75).
 
 [Explore the Python notebook](movie-correlation.ipynb) · [Review the correlation results](correlations.csv)
 
